@@ -1,0 +1,5 @@
+# Modules
+
+```
+module IDENTIFIER;
+```
