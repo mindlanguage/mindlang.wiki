@@ -1,4 +1,4 @@
-# Alias Statements
+# Alias Statement
 
 ```
 alias IDENTIFIER = TYPE;
