@@ -12,4 +12,4 @@ fn IDENTIFIER(TEMPLATE_ARGS, ...)() { ... }
 fn IDENTIFIER(TEMPLATE_ARGS, ...)(PARAMETERS, ...) { ... }
 ```
 
-Nested functions is supported.
+Nested functions are supported.
